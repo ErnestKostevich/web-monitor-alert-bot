@@ -9,11 +9,11 @@
 ![Paid APIs](https://img.shields.io/badge/Paid%20APIs-%240-22c55e)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Get a Telegram ping the moment a product is back in stock, a price drops below your target, a JSON API value changes, or a feed publishes something new. Alerts go to your DM or any channel/group. Only > 🚀 **[Try the Live Demo →](https://t.me/ernest_bots_demo_bot)** [@ernest_bots_demo_bot](https://t.me/ernest_bots_demo_bot): a live 24/7 interactive Telegram showcase (EN/RU: booking, shop, alerts).
+> 🚀 **[Try the Live Demo →](https://t.me/ernest_bots_demo_bot)** [@ernest_bots_demo_bot](https://t.me/ernest_bots_demo_bot): a live 24/7 interactive Telegram showcase (EN/RU: booking, shop, alerts).
 >
 > 💬 **Need a custom bot?** Message [@ErnKostevich](https://t.me/ErnKostevich).
 
-two dependencies: `aiogram` and `aiohttp`.
+Get a Telegram ping the moment a product is back in stock, a price drops below your target, a JSON API value changes, or a feed publishes something new. Alerts go to your DM or any channel/group. Only two dependencies: `aiogram` and `aiohttp`.
 
 ---
 
