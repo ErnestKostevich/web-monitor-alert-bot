@@ -153,7 +153,7 @@ This repo is a free starter. If you'd rather have it working for *your* sites to
 
 💳 **Payment:** USDT or Telegram Stars (no Stripe required). Full source code is yours.
 
-👉 **DM [@ErnKostevich](https://t.me/ErnKostevich)** · Portfolio: [kostevich-ernest.vercel.app](https://kostevich-ernest.vercel.app) (EN) / [ernest-kostevich.vercel.app](https://ernest-kostevich.vercel.app) (RU)
+👉 **DM [@ErnKostevich](https://t.me/ErnKostevich)** · Portfolio: [ernest-kostevich.vercel.app](https://ernest-kostevich.vercel.app) (EN) / [kostevich-ernest.vercel.app](https://kostevich-ernest.vercel.app) (RU)
 
 ⭐ If this saved you time, star the repo so others can find it.
 
@@ -168,4 +168,4 @@ This repo is a free starter. If you'd rather have it working for *your* sites to
 - Готовый бот под ключ из 9 шаблонов за 24–72 ч — **5 000 – 9 000 ₽**
 - Оплата: USDT / Telegram Stars / перевод, без Stripe
 
-👉 Пишите **[@ErnKostevich](https://t.me/ErnKostevich)** · Портфолио: [ernest-kostevich.vercel.app](https://ernest-kostevich.vercel.app)
+👉 Пишите **[@ErnKostevich](https://t.me/ErnKostevich)** · Портфолио: [kostevich-ernest.vercel.app](https://kostevich-ernest.vercel.app)
