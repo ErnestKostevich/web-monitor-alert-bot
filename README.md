@@ -9,6 +9,20 @@
 ![Paid APIs](https://img.shields.io/badge/Paid%20APIs-%240-22c55e)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+<p align="center">
+  <a href="https://t.me/ernest_bots_demo_bot">
+    <img src="https://ernest-kostevich.vercel.app/demos/monitor-demo.gif" alt="Web Monitor Alert Bot Live Demo" width="680" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://t.me/ernest_bots_demo_bot"><strong>🚀 Try Live Interactive Demo Bot (@ernest_bots_demo_bot)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://ernest-kostevich.vercel.app/demos/web-monitor-alert-bot-demo.mp4"><strong>🎬 Watch HD MP4 (0:22)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/ErnKostevich"><strong>💬 Order Turnkey ($79–$149)</strong></a>
+</p>
+
 > 🚀 **[Try the Live Demo →](https://t.me/ernest_bots_demo_bot)** [@ernest_bots_demo_bot](https://t.me/ernest_bots_demo_bot): a live 24/7 interactive Telegram showcase (EN/RU: booking, shop, alerts).
 >
 > 💬 **Need a custom bot?** Message [@ErnKostevich](https://t.me/ErnKostevich).
